@@ -3,7 +3,7 @@ import thumbnailPath from './assets/thumbnail.png';
 
 import { initCommentPanel } from "./panel/comment";
 
-// Extend the ExtensionPanelRegistration type to include description and thumbnail
+// Extend the ExtensionPanelRegistration type to include description and thumbnail (Not Supported By Official Foxglove)
 export interface ExtendedExtensionPanelRegistration extends ExtensionPanelRegistration {
   description?: string;
   thumbnail?: string;
